@@ -1,0 +1,10 @@
+Your Conversation Log:
+You: Hi, I'm ilias
+AI: Hello, Ilias! How can I assist you today?
+You: Good morning
+AI: Good morning! How's your day going so far?
+You: Tell me a joke
+AI: Sure! Why don't scientists trust atoms? 
+
+Because they make up everything!
+End of Conversation
